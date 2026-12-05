@@ -274,6 +274,18 @@ main { display: block; }
 .band-programs li::before { content: ""; width: 8px; height: 8px; border-radius: 50%; background: var(--on-green); opacity: 0.7; flex: none; transform: translateY(-1px); }
 
 /* ---------- Research ---------- */
+/* research theme index */
+.section-tight { padding-block: clamp(28px, 3.5vw, 44px); }
+.theme-nav { list-style: none; margin: 0; padding: 0; display: grid; gap: 14px; grid-template-columns: 1fr; }
+@media (min-width: 560px) { .theme-nav { grid-template-columns: repeat(2, 1fr); } }
+@media (min-width: 960px) { .theme-nav { grid-template-columns: repeat(4, 1fr); } }
+.theme-nav a { display: flex; flex-direction: column; gap: 6px; height: 100%; padding: 16px 18px 18px; border: 1px solid var(--line); border-radius: var(--radius); background: var(--surface); color: var(--ink); text-decoration: none; transition: border-color .15s, transform .15s; }
+.theme-nav a:hover { border-color: var(--green); transform: translateY(-2px); }
+.theme-nav a:focus-visible { outline: 2px solid var(--green); outline-offset: 2px; }
+.tn-num { font-family: var(--font-mono); font-size: 0.78rem; color: var(--magenta); letter-spacing: 0.12em; }
+.tn-title { font-family: var(--font-display); font-weight: 700; font-size: 1.05rem; line-height: 1.5; }
+.tn-sub { font-size: 0.85rem; color: var(--muted); line-height: 1.6; }
+html { scroll-behavior: smooth; }
 .theme { display: grid; gap: clamp(24px, 3.5vw, 48px); padding-block: clamp(40px, 5vw, 72px); border-top: 1px solid var(--line); }
 .theme:first-of-type { border-top: 0; }
 @media (min-width: 960px) {
