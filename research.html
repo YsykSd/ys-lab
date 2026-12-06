@@ -9,7 +9,7 @@
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
 <link rel="alternate" hreflang="en" href="research_en.html">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=Kosugi+Maru&family=Zen+Kaku+Gothic+New:wght@400;500;700&family=Zen+Maru+Gothic:wght@500;700&display=swap">
-<link rel="stylesheet" href="style.css?v=b2df334f">
+<link rel="stylesheet" href="style.css?v=f981aac3">
 </head>
 <body>
 <a class="skip" href="#main">本文へスキップ</a>
@@ -59,13 +59,25 @@
   <p class="question">複雑に重なり合う膜の形を、どうすれば正確に測れるのか？</p>
   <p>1つの細胞の中で4つの前胞子膜が重なり合いながら形を変えていくため、顕微鏡画像から一つひとつを正確に計測するのは簡単ではありません。私たちは、深層学習（Mask R-CNN）を用いて重なり合う前胞子膜を分離・定量する解析手法 <strong>DeMemSeg</strong> を開発し、詳細なプロトコルも公開しました。</p>
   <ul class="refs"><li>Taguchi S <i>et al.</i> (2025) <i>Cell Struct Funct</i> 50: 183–195</li><li>Taguchi S <i>et al.</i> (2025) <i>Bio-protocol</i> 15: e5520</li></ul>
-</div><figure class="figure"><img src="fig-imageanalysis.png" alt="画像解析パイプラインの図。画像取得と前処理、Cellpose による単一細胞の切り出し、ImageJ でのアノテーション、Mask R-CNN による学習と予測、膜の長さと丸さの定量。" loading="lazy"><figcaption>画像取得から、単一細胞の切り出し、アノテーション、Mask R-CNN による学習・予測、定量までの解析パイプライン。</figcaption></figure></article><article id="theme4" class="theme single"><div class="theme-text">
+</div><figure class="figure"><img src="fig-imageanalysis.png" alt="画像解析パイプラインの図。画像取得と前処理、Cellpose による単一細胞の切り出し、ImageJ でのアノテーション、Mask R-CNN による学習と予測、膜の長さと丸さの定量。" loading="lazy"><figcaption>画像取得から、単一細胞の切り出し、アノテーション、Mask R-CNN による学習・予測、定量までの解析パイプライン。</figcaption></figure></article><article id="theme4" class="theme"><div class="theme-text">
   <span class="theme-num">Theme 4 · Imaging &amp; collaborations</span>
   <h2>膜交通のライブイメージングと共同研究</h2>
   <div class="prose"><p>私たちはこれまで、超解像共焦点ライブイメージング顕微鏡を用いて、酵母のゴルジ体や ER–ゴルジ体間の膜交通の動態を解析してきました。現在も理化学研究所との共同研究にて、イメージングと画像解析を進めています。</p>
   <p>このほか、RNA結合タンパク質による遺伝子発現制御や野生酵母の性質の解析など、学内外の研究者とともに幅広いテーマに取り組んでいます。</p></div>
   <ul class="refs"><li>Tojima T, Suda Y <i>et al.</i> (2024) <i>eLife</i> 13</li><li>Kurokawa K <i>et al.</i> (2019) <i>J Cell Biol</i> 218: 1602–1618</li><li>Suda Y <i>et al.</i> (2013) <i>PNAS</i> 110: 18976–18981</li></ul>
-</div></article></div></section>
+</div><figure class="figure figure-pair">
+  <div class="pair">
+    <div class="anim-frame">
+      <video class="anim" autoplay muted loop playsinline preload="auto" poster="hug-and-kiss-poster.png" width="390" height="602" aria-label="ゴルジ体が小胞体の出口部位に接近し、接触（ハグ＆キス）して、解離する様子のアニメーション">
+        <source src="hug-and-kiss.webm" type="video/webm">
+        <source src="hug-and-kiss.mp4" type="video/mp4">
+      </video>
+      <button class="anim-toggle" type="button" data-label-pause="一時停止" data-label-play="再生">一時停止</button>
+    </div>
+    <img src="fig-cheek-to-cheek.png" width="390" height="602" alt="小胞体とゴルジ体が接した場で、積荷（緑の四角）が受け渡され、積荷受容体が矢印に沿って小胞体へ戻される様子の模式図" loading="lazy">
+  </div>
+  <figcaption>左：ゴルジ体が小胞体の出口部位に近づいて接し（ハグ＆キス）、離れていく様子（アニメーション）。右：小胞体とゴルジ体が接している場で、積荷が受け渡され、積荷受容体が小胞体へ戻される様子。</figcaption>
+</figure></article></div></section>
 <section class="section"><div class="wrap">
   <div class="section-head"><span class="eyebrow">Projects</span><h2 class="section-title">研究プロジェクト</h2></div>
   <ul class="grants"><li><span class="g-meta">2026–2028年度 · 科研費 基盤研究(C)・研究代表者</span><span class="g-title">前胞子膜の形態形成を制御する分子機構の包括的解明</span></li><li><span class="g-meta">2026–2027年度 · 科研費 挑戦的研究（萌芽）</span><span class="g-title">野生酵母が示す微生物の社会性と適応戦略の解明</span></li><li><span class="g-meta">2025–2026年度 · 飯島藤十郎記念食品科学振興財団</span><span class="g-title">酵母単独によるデンプン糖化を目指したグルコアミラーゼの研究</span></li><li><span class="g-meta">2024–2026年度 · 大隅基礎科学創成財団</span><span class="g-title">出芽酵母胞子形成における生体膜消失メカニズムと生物学的意義</span></li><li><span class="g-meta">2021–2023年度 · 科研費 基盤研究(C)・研究代表者</span><span class="g-title">出芽酵母胞子形成におけるオルガネラ分配</span></li><li><span class="g-meta">2018–2022年度 · 科研費 基盤研究(S)・研究分担者（代表：中野明彦）</span><span class="g-title">ゴルジ体を中心とした選別輸送機構の超解像ライブイメージングによる完全解明</span></li></ul>
